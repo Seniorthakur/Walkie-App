@@ -1,0 +1,16 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.agrakur.freewalkie'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.agrakur.freewalkie'
+        minSdk 26
+        targetSdk 35
+        versionCode 12
+        versionName '1.2.0'
+        buildConfigField 'String', 'SERVER', '"https://freewalkie.agrakur.com"'
+    }
+    buildFeatures { buildConfig true }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies { implementation 'io.github.webrtc-sdk:android:150.7871.09' }
